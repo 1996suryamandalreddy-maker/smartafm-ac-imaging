@@ -8,7 +8,7 @@ The organizer provides the [SmartAFM digital twin](https://smartafm.com/). The e
 
 - Per-experiment scores, summary tables and rendered figures. The figures show processed comparisons. The underlying height arrays, raw force channels, simulation responses, logs and local account files are excluded.
 - The frozen C5 estimator and its [operating points](../results/c5x/model/final.json). The legacy [tip calibration tables](../afmac/tip_tables/) contain aggregate calibration values only. The loader accepts the original per-line format when available.
-- Five short walkthroughs that compute statistics directly from the published CSVs. The longer lab notebook generators in `scripts/make_c*x_notebook.py` require the original local experiments. They are not needed for judging.
+- Five executed walkthroughs with saved figures, offline demonstrations and statistics from the published CSVs. The longer lab notebook generators in `scripts/make_c*x_notebook.py` require the original local experiments. They are not needed for judging.
 
 Reports describe the full experiments. Paths to individual runs, logs, offline analyses and historical notebooks in those reports refer to the original experiment workspace. Published links point to the files included here. The Windows launcher `py -3.14` in the reports can be replaced by `python` in the activated environment.
 
